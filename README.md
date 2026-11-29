@@ -110,7 +110,6 @@
   src="https://skillicons.dev/icons?i=java,python,cpp,c,javascript,r"
   alt="Programming Languages"
 />
-
 <br><br>
 
 ### 📊 Data Science & AI
@@ -119,7 +118,6 @@
   src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn"
   alt="Data Science and AI"
 />
-
 <br><br>
 
 ### 🌐 Web Development
@@ -128,7 +126,6 @@
   src="https://skillicons.dev/icons?i=html,css,react,nodejs,spring"
   alt="Web Development"
 />
-
 <br><br>
 
 ### 🗄️ Databases & Cloud
@@ -137,7 +134,6 @@
   src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,aws,docker"
   alt="Databases and Cloud"
 />
-
 <br><br>
 
 ### ⚙️ Tools & Platforms
@@ -146,7 +142,6 @@
   src="https://skillicons.dev/icons?i=git,github,vscode,postman"
   alt="Tools and Platforms"
 />
-
 </div>
 
 <br>
