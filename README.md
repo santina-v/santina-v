@@ -22,9 +22,7 @@
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=800&lines=AI+%26+Data+Science+Student;Aspiring+Data+Analyst;Machine+Learning+Enthusiast;Full-Stack+Developer;Turning+Data+Into+Insights"
   alt="Typing SVG"
 />
-
 <br><br>
-
 <a href="https://github.com/santina-v">
   <img src="https://img.shields.io/github/followers/santina-v?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=EF93C4" alt="GitHub Followers">
 </a>
