@@ -52,11 +52,12 @@
 
 <table align="center">
 <tr>
+
 <td width="65%" valign="middle">
 
 ### Hi, I'm Santina 💗
 
-🎓 I'm a AI & Data Science student at Sri Krishna College of Engineering and Technology.
+🎓 I'm an AI & Data Science student at Sri Krishna College of Engineering and Technology.
 
 💻 I'm passionate about **Data Analytics, Artificial Intelligence, Machine Learning, and Software Development**.
 
@@ -80,8 +81,6 @@
 
 <br><br>
 
-<td width="35%" align="center">
-
 <img
   src="./art/santina-pixel.png"
   alt="Santina Pixel Art"
@@ -90,7 +89,6 @@
 
 </td>
 
-</td>
 </tr>
 </table>
 
