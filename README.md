@@ -64,9 +64,8 @@
 
 🌱 Currently learning:
 
-- **[SKILL / TECHNOLOGY 1]**
-- **[SKILL / TECHNOLOGY 2]**
-- **[SKILL / TECHNOLOGY 3]**
+- Quantum Computing
+- Prompt Engineering
 
 💡 I love building projects, solving problems, participating in hackathons, and continuously learning new technologies.
 
