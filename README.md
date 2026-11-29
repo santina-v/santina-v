@@ -381,19 +381,25 @@ jobs:
 <td width="50%" valign="top">
 
 <h3 align="center">
-  📊 Data Analytics
+  🛒 ShopSphere
 </h3>
 
 <p align="center">
-  <b>More projects coming soon...</b><br>
-  Building data-driven solutions with Python, SQL, statistics, visualization and machine learning.
+  <a href="https://github.com/santina-v/E-Commerce-Platform.git">
+    <img src="https://img.shields.io/badge/View_Project-FF69B4?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+<p align="center">
+  Full-stack e-commerce marketplace with product search and filters, cart, secure JWT authentication, transactional order processing, wishlist, coupons, and an admin dashboard.
 </p>
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/SQL-FF69B4?style=flat-square">
-<img src="https://img.shields.io/badge/Data_Analytics-F8BBD0?style=flat-square&logoColor=black">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
 
 </p>
 
