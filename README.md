@@ -80,11 +80,15 @@
 
 <br><br>
 
+<td width="35%" align="center">
+
 <img
-  src="https://github.com/santina-v/santina-v/raw/main/[YOUR_PROFILE_IMAGE].png"
-  width="240"
-  alt="Santina"
+  src="./art/santina-pixel.png"
+  alt="Santina Pixel Art"
+  width="280"
 />
+
+</td>
 
 </td>
 </tr>
