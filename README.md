@@ -198,31 +198,6 @@
 
 ---
 
-<!-- ========================================================= -->
-<!--                 CONTRIBUTION ACTIVITY                     -->
-<!-- ========================================================= -->
-
-<h2 align="center">📊 Contribution Activity</h2>
-
-<div align="center">
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=santina-v&show_icons=true&hide_border=true&bg_color=00000000&title_color=EF93C4&icon_color=FF69B4&text_color=FFFFFF&ring_color=F8BBD0"
-  width="48%"
-  alt="Santina's GitHub Stats"
-/>
-
-<img
-  src="https://github-readme-streak-stats.herokuapp.com/?user=santina-v&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4"
-  width="48%"
-  alt="Santina's GitHub Streak"
-/>
-
-</div>
-
-<br>
-
----
 
 <!-- ========================================================= -->
 <!--                   CONTRIBUTION SNAKE                       -->
