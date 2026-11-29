@@ -207,9 +207,9 @@
 <div align="center">
 
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=santina-v&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true&custom_title=santina-v%27s%20Contribution%20Graph"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=santina-v&bg_color=0D1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true"
   width="95%"
-  alt="GitHub Contribution Graph"
+  alt="Santina's GitHub Contribution Graph"
 />
 
 </div>
